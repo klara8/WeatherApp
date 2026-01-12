@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hsl(0, 0%, 95%);
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pocasiForm {
+    margin: 20px;
+}
+
+.forms {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.mestoInput {
+    padding: 10px;
+    padding-left: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: 2px solid hsla(0, 0%, 20%, 0.3);
+    border-radius: 45px;
+    margin: 10px;
+    width: 400px;
+}
+
+button[type="submit"] {
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: bold;
+    font-size: 1.5em;
+    border: 2px solid hsl(0, 0%, 100%);
+    border-radius: 45px;
+    background-color: hsl(211, 94%, 49%);
+    color: hsl(0, 0%, 100%);
+    cursor: pointer;
+}
+
+button[type="submit"].geolocbutton {
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: bold;
+    font-size: 1.5em;
+    border: 2px solid hsl(0, 0%, 100%);
+    border-radius: 45px;
+    background-color: hsl(273, 60%, 35%);
+    color: hsl(0, 0%, 100%);
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: hsl(211, 94%, 40%);
+}
+
+.kartaAktualniPocasi {
+    background: linear-gradient(180deg, hsl(266, 33%, 12%), hsl(243, 50%, 70%));
+    color: hsl(0, 0%, 100%);
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px hsl(0, 0%, 20%);
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
+
+.mestoNazev,
+.teplota {
+    font-size: 2rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 100%, 0.75);
+    margin-bottom: 25px;
+}
+
+.vlhkost {
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.popisPocasi {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.obrazekPocasi {
+    margin: 0;
+    font-size: 7rem;
+}
+
+.errorText {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: hsla(0, 0%, 100%, 0.75);
+}
+
+
+.kartaHodinovePocasi00,
+.kartaHodinovePocasi03,
+.kartaHodinovePocasi06,
+.kartaHodinovePocasi09,
+.kartaHodinovePocasi12,
+.kartaHodinovePocasi15,
+.kartaHodinovePocasi18,
+.kartaHodinovePocasi21 {
+    background: linear-gradient(180deg, hsl(266, 33%, 12%), hsl(243, 50%, 70%));
+    color: hsl(0, 0%, 100%);
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px hsl(0, 0%, 20%);
+    min-width: 100px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
